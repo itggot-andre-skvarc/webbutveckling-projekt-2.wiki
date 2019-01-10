@@ -1,3 +1,19 @@
+# 19/01/10
+ 
+# Det som gick bra
+
+Jag lyckades lösa mitt problem med mitt grid! 
+
+
+# Det som gick mindre bra
+
+Att jag var fast på samma problem ganska länge:/
+
+# Vad jag ska göra nästa gång
+ 
+Lägga till verser i divarna och börja med några animationer!
+
+
 # 18/12/06
  
 # Det som gick bra
