@@ -1,3 +1,18 @@
+# 19/01/17
+ 
+# Det som gick bra
+
+Jag Fick in mina julverser där jag ville ha dom! Även förberett för att sätta in mina bilder.
+
+
+# Det som gick mindre bra
+
+Ett litet problem med gridet men det löste sig, hann inte börja med mina animationer
+
+# Vad jag ska göra nästa gång
+ 
+Lägga till några bilder och börja med animationerna!
+
 # 19/01/10
  
 # Det som gick bra
