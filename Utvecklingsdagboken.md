@@ -1,3 +1,18 @@
+# 19/01/24
+ 
+# Det som gick bra
+
+Jag beskärde mina bilder och lade in dom på sidan, med hjälp utav paint.net! 
+
+
+# Det som gick mindre bra
+
+Jag hade problem med min postioning när jag skulle börja med java scriptet, vilket jag inte lyckades med och håller på med fortfarande.
+
+# Vad jag ska göra nästa gång
+
+Fixa animationerna med javascriptet
+
 # 19/01/17
  
 # Det som gick bra
