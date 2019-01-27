@@ -2,16 +2,15 @@
  
 # Det som gick bra
 
-Jag beskärde mina bilder och lade in dom på sidan, med hjälp utav paint.net! 
+Jag beskärde mina bilder, med hjälp utav paint.net och lade in dom på sidan med url!
 
 
 # Det som gick mindre bra
 
-Jag hade problem med min postioning när jag skulle börja med java scriptet, vilket jag inte lyckades med och håller på med fortfarande.
+Jag hade problem med min postioning när jag skulle börja med java scriptet, vilket jag inte lyckades med och håller på med fortfarande. Där jag försöker med position absuloute och releative.
 
-# Vad jag ska göra nästa gång
-
-Fixa animationerna med javascriptet
+# Vad jag ska göra nästa 
+Länka ihop animationerna med javascriptet, och få dom att fungera!
 
 # 19/01/17
  
